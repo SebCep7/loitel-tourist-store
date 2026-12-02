@@ -1,16 +1,51 @@
-# React + Vite
+# Loitel Tourist Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
 
-Currently, two official plugins are available:
+Loitel Tourist Store es un e-commerce inmersivo de viajes
+desarrollado durante el curso de React de Coderhouse.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El objetivo del proyecto es crear una plataforma donde
+los usuarios puedan descubrir destinos, adquirir paquetes
+turísticos, reservar alojamientos, explorar experiencias
+y comprar productos para sus viajes.
 
-## React Compiler
+## Categorías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Paquetes turísticos
+- Hoteles
+- Experiencias y excursiones
+- Travel Shop
 
-## Expanding the ESLint configuration
+## Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- JavaScript
+- HTML5
+- Vite
+- Node.js
+- Git
+- GitHub
+
+## Instalación
+
+Instalar las dependencias del proyecto:
+
+npm install
+
+## Ejecución
+
+Iniciar el servidor de desarrollo:
+
+npm run dev
+
+## Estado del proyecto
+
+Pre-entrega 1: creación, limpieza y organización
+de la estructura inicial del proyecto.
+
+Proyecto en desarrollo.
+
+## Autor
+
+Sebastián Loitegui
